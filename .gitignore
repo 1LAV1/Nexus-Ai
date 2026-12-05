@@ -31,3 +31,61 @@ build/
 
 ### VS Code ###
 .vscode/
+
+
+
+# Maven
+target/
+.mvn/wrapper/maven-wrapper.jar
+
+# Compiled Java files
+*.class
+
+# Logs
+*.log
+logs/
+
+# Spring Boot
+spring-boot-devtools.properties
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+application-secret.properties
+
+# IDE - IntelliJ
+.idea/
+*.iml
+out/
+
+# IDE - VS Code
+.vscode/
+*.code-workspace
+
+# Eclipse / STS
+.project
+.classpath
+.settings/
+.springBeans
+.sts4-cache/
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.swp
+*.bak
+
+# Test reports
+surefire-reports/
+failsafe-reports/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
